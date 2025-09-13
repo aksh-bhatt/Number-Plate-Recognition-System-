@@ -27,8 +27,8 @@ This project is a smart license plate recognition system that uses advanced comp
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/anil-02k/number-plate-.git
-   cd number-plate-
+   https://github.com/aksh-bhatt/Number-Plate-Recognition-System-.git
+   cd Number-Plate-Recognition-System-
    ```
 
 2. Create and activate a virtual environment (optional but recommended):
